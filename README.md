@@ -66,6 +66,18 @@ I may spend more time with roadmaps than registers now—but I still love making
 
 </div>
 
+## Open source contributions
+
+A few recent contributions that made it upstream. Each one links to the merged pull request.
+
+<!-- BEGIN MERGED OSS CONTRIBUTIONS -->
+| Project | Contribution | Pull request |
+|---|---|---|
+| [![Webots](https://img.shields.io/badge/Webots-Robotics-1F6FEB?style=flat-square&logo=github&logoColor=white)](https://github.com/cyberbotics/webots) | Fixed animation slider event-listener cleanup in the web UI. | [![Merged PR 7241](https://img.shields.io/badge/PR%20%237241-Merged-8250DF?style=flat-square&logo=github&logoColor=white)](https://github.com/cyberbotics/webots/pull/7241) |
+| [![PyRoboSim](https://img.shields.io/badge/PyRoboSim-Robotics-3776AB?style=flat-square&logo=github&logoColor=white)](https://github.com/sea-bass/pyrobosim) | Handled empty polygons gracefully during sampling. | [![Merged PR 467](https://img.shields.io/badge/PR%20%23467-Merged-8250DF?style=flat-square&logo=github&logoColor=white)](https://github.com/sea-bass/pyrobosim/pull/467) |
+| [![pmacct](https://img.shields.io/badge/pmacct-Networking-2496ED?style=flat-square&logo=github&logoColor=white)](https://github.com/pmacct/pmacct) | Clarified IPv6 listener behavior and flow address-family support. | [![Merged PR 971](https://img.shields.io/badge/PR%20%23971-Merged-8250DF?style=flat-square&logo=github&logoColor=white)](https://github.com/pmacct/pmacct/pull/971) |
+<!-- END MERGED OSS CONTRIBUTIONS -->
+
 ## GitHub telemetry
 <div align="center">
 
