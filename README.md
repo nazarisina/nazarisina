@@ -68,6 +68,10 @@ I may spend more time with roadmaps than registers now—but I still love making
 
 ## Open source contributions
 
+🤖 **[Webots](https://github.com/cyberbotics/webots) Committer · [Cyberbotics](https://github.com/cyberbotics)**
+
+Member of the Cyberbotics Committers team. [Merged contribution #7241](https://github.com/cyberbotics/webots/pull/7241).
+
 A few recent contributions that made it upstream. Each one links to the merged pull request.
 
 <!-- BEGIN MERGED OSS CONTRIBUTIONS -->
